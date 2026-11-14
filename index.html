@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breno Almeida Cunha — Portfólio Executivo & Currículos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --primary-dark: #0f172a;
+            --esg: #15803d;
+            --com: #0284c7;
+            --ti: #7c3aed;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text-dark: #0f172a;
+            --text-muted: #475569;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--bg);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* HEADER HERO */
+        .hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+            color: white;
+            border-radius: 16px;
+            padding: 48px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.25);
+            margin-bottom: 40px;
+        }
+
+        .hero-img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+            flex-shrink: 0;
+        }
+
+        .hero-content h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.4rem;
+            margin-bottom: 8px;
+        }
+
+        .hero-tagline {
+            font-size: 1.15rem;
+            color: #93c5fd;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .hero-bio {
+            font-size: 0.95rem;
+            color: #e2e8f0;
+            max-width: 700px;
+            margin-bottom: 24px;
+        }
+
+        .hero-badges {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hero-badge {
+            background: rgba(255,255,255,0.12);
+            backdrop-filter: blur(8px);
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-size: 0.82rem;
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* SEÇÃO DE CURRÍCULOS DIRECIONADOS */
+        .section-title {
+            text-align: center;
+            margin-bottom: 12px;
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: var(--primary-dark);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 36px;
+            font-size: 1rem;
+        }
+
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 28px;
+            margin-bottom: 48px;
+        }
+
+        .resume-card {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 32px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .resume-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+        }
+
+        .card-esg::before { background: var(--esg); }
+        .card-com::before { background: var(--com); }
+        .card-ti::before { background: var(--ti); }
+
+        .resume-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 16px 32px rgba(0,0,0,0.1);
+        }
+
+        .card-icon {
+            font-size: 2.2rem;
+            margin-bottom: 16px;
+            display: inline-block;
+        }
+
+        .card-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .card-esg .card-title { color: var(--esg); }
+        .card-com .card-title { color: var(--com); }
+        .card-ti .card-title { color: var(--ti); }
+
+        .card-desc {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .card-highlights {
+            list-style: none;
+            margin-bottom: 24px;
+            font-size: 0.85rem;
+            color: var(--text-dark);
+        }
+
+        .card-highlights li {
+            padding: 4px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-card {
+            display: inline-block;
+            text-align: center;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.2s;
+            color: white;
+        }
+
+        .card-esg .btn-card { background: var(--esg); }
+        .card-esg .btn-card:hover { background: #14532d; }
+
+        .card-com .btn-card { background: var(--com); }
+        .card-com .btn-card:hover { background: #0369a1; }
+
+        .card-ti .btn-card { background: var(--ti); }
+        .card-ti .btn-card:hover { background: #5b21b6; }
+
+        /* MULTILÍNGUE & GLOBAL */
+        .global-box {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            border: 1px solid var(--border);
+            margin-bottom: 48px;
+        }
+
+        .global-box h3 {
+            font-size: 1.25rem;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary-dark);
+        }
+
+        .lang-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        .lang-pill {
+            background: #f1f5f9;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* CONTATO & FOOTER */
+        .contact-bar {
+            background: #0f172a;
+            color: white;
+            border-radius: 12px;
+            padding: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .contact-info a {
+            color: #38bdf8;
+            text-decoration: none;
+            margin-right: 20px;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 800px) {
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding: 32px 20px;
+            }
+            .hero-badges {
+                justify-content: center;
+            }
+            .contact-bar {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- HERO -->
+        <header class="hero">
+            <img src="./img/foto_Perfil_site.jpg" alt="Breno Almeida Cunha" class="hero-img">
+            <div class="hero-content">
+                <h1>Breno Almeida Cunha</h1>
+                <p class="hero-tagline">Comunicação Estratégica • Especialista em ESG • Tecnologia & Negócios</p>
+                <p class="hero-bio">
+                    Mais de 18 anos de experiência em gestão de imagem, relações institucionais e liderança executiva (8 anos como Chefe de Comunicação no Exército Brasileiro). Atualmente integrando a agenda ESG à tecnologia de dados via <strong>FATEC Santos (ADS)</strong>, com MBA em Gestão de Negócios e vivência internacional.
+                </p>
+                <div class="hero-badges">
+                    <span class="hero-badge">📍 Santos - SP (Polo Portuário)</span>
+                    <span class="hero-badge">🎓 Pós em ESG & Sustentabilidade</span>
+                    <span class="hero-badge">💻 ADS na FATEC Santos</span>
+                    <span class="hero-badge">💼 MBA em Gestão de Negócios</span>
+                    <span class="hero-badge">🌱 Monitor Ambiental Certificado</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- SELEÇÃO DE CURRÍCULOS DIRECIONADOS -->
+        <section>
+            <h2 class="section-title">Currículos Estratégicos Personalizados</h2>
+            <p class="section-subtitle">Escolha a versão adequada para o perfil da oportunidade:</p>
+
+            <div class="cards-grid">
+                <!-- CARD 1: ESG -->
+                <div class="resume-card card-esg">
+                    <div>
+                        <span class="card-icon">🌱</span>
+                        <h3 class="card-title">ESG & Sustentabilidade</h3>
+                        <p class="card-desc">
+                            Voltado para multinacionais, indústria florestal/celulose (ex: Suzano), logística portuária e comitês socioambientais.
+                        </p>
+                        <ul class="card-highlights">
+                            <li>✓ Frameworks: GRI, ODS e Pacto Global ONU</li>
+                            <li>✓ Conexão de métricas ESG com Power BI / FATEC</li>
+                            <li>✓ Caso prático: 1º ingresso de mulheres oficiais</li>
+                            <li>✓ Certificação em Monitoria Ambiental</li>
+                        </ul>
+                    </div>
+                    <a href="curriculo-esg.html" class="btn-card">Acessar Currículo ESG ➔</a>
+                </div>
+
+                <!-- CARD 2: COMUNICAÇÃO -->
+                <div class="resume-card card-com">
+                    <div>
+                        <span class="card-icon">📢</span>
+                        <h3 class="card-title">Comunicação Corporativa</h3>
+                        <p class="card-desc">
+                            Para cargos de Assessoria de Imprensa, Relações Institucionais, Gestão de Reputação e Comunicação de Liderança.
+                        </p>
+                        <ul class="card-highlights">
+                            <li>✓ 8 anos chefiando comunicação militar de alto nível</li>
+                            <li>✓ Recepção e cerimonial de Chefes de Estado</li>
+                            <li>✓ +200% de crescimento em funil de inscrições</li>
+                            <li>✓ Gestão de crise e relações governamentais</li>
+                        </ul>
+                    </div>
+                    <a href="curriculo-comunicacao.html" class="btn-card">Acessar Currículo Comunicação ➔</a>
+                </div>
+
+                <!-- CARD 3: TI & PROJETOS -->
+                <div class="resume-card card-ti">
+                    <div>
+                        <span class="card-icon">💻</span>
+                        <h3 class="card-title">TI & Análise de Sistemas</h3>
+                        <p class="card-desc">
+                            Para vagas de Desenvolvedor Web, Analista de Sistemas e Gestão de Projetos de TI (Ponte entre Negócio e Tecnologia).
+                        </p>
+                        <ul class="card-highlights">
+                            <li>✓ Graduação ADS pela renomada FATEC Santos</li>
+                            <li>✓ Front-End & Back-End (PHP, MySQL, JS) SENAC</li>
+                            <li>✓ Power BI, Modelagem de Dados e Excel Avançado</li>
+                            <li>✓ Maturidade executiva e gestão ágil de projetos</li>
+                        </ul>
+                    </div>
+                    <a href="curriculo-ti.html" class="btn-card">Acessar Currículo TI ➔</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- BAGAGEM INTERNACIONAL & IDIOMAS -->
+        <section class="global-box">
+            <h3>🌍 Perfil Global & Competências Multilíngues</h3>
+            <p style="color: var(--text-muted); font-size: 0.95rem;">
+                Experiência de viagens e vivência internacional pelo <strong>Chile</strong> (América Latina) e diversos países da <strong>Europa</strong>, permitindo desenvoltura em negociações multiculturais, compliance e auditorias globais.
+            </p>
+            <div class="lang-pills">
+                <div class="lang-pill">
+                    <span style="font-size: 1.4rem;">🇺🇸</span>
+                    <div><strong>Inglês:</strong> Comunicação funcional para negócios & leitura técnica</div>
+                </div>
+                <div class="lang-pill">
+                    <span style="font-size: 1.4rem;">🇪🇸</span>
+                    <div><strong>Espanhol:</strong> Conversação fluida e desenvoltura operacional (Chile)</div>
+                </div>
+                <div class="lang-pill">
+                    <span style="font-size: 1.4rem;">🇫🇷</span>
+                    <div><strong>Francês:</strong> Noções básicas e estudos em andamento</div>
+                </div>
+                <div class="lang-pill">
+                    <span style="font-size: 1.4rem;">🇮🇹</span>
+                    <div><strong>Italiano:</strong> Noções básicas e estudos em andamento</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTATO -->
+        <footer class="contact-bar">
+            <div>
+                <h3>Breno Almeida Cunha</h3>
+                <p style="color: #94a3b8; font-size: 0.9rem;">Disponível para novos desafios profissionais.</p>
+            </div>
+            <div class="contact-info">
+                <a href="mailto:brenoach@gmail.com">✉️ brenoach@gmail.com</a>
+                <a href="tel:19996824805">📱 (19) 99682-4805</a>
+                <a href="https://linkedin.com/in/breno-almeida-cunha/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/brenoach" target="_blank">GitHub</a>
+            </div>
+        </footer>
+    </div>
+
+</body>
+</html>
