@@ -1,4 +1,4 @@
-# Olá! Sou Breno Almeida Cunha 👋
+# Olá! Sou Breno da Silva Néto Almeida Cunha 👋
 
 <p align="center">
   <strong>Especialista em Comunicação Corporativa & ESG | Graduando em Análise e Desenvolvimento de Sistemas (FATEC Santos)</strong>
@@ -17,8 +17,8 @@
 Profissional multidisciplinar com mais de 18 anos de experiência em gestão de imagem, relações institucionais e liderança (8 anos como **Chefe de Comunicação Social no Exército Brasileiro**).
 
 Hoje, direciono minha trajetória para conectar **Sustentabilidade Corporativa (ESG), Gestão Estratégica e Tecnologia de Dados**:
-* 🎓 Graduando em **Análise e Desenvolvimento de Sistemas (ADS)** na renomada **FATEC Santos** (noturno).
-* 🌱 **Pós-Graduado em ESG & Sustentabilidade Corporativa** e **Monitor Ambiental Certificado**.
+* 🎓 Graduando em **Análise e Desenvolvimento de Sistemas (ADS)** na renomada **FATEC Santos** (noturno, 2026 – 2029).
+* 🌱 **Pós-Graduado em ESG & Sustentabilidade Corporativa** (Senac) e **Monitor Ambiental Certificado**.
 * 💼 **MBA Executivo em Gestão de Negócios** (Braz Cubas).
 * 📢 Bacharel em **Comunicação Social (Web-Jornalismo)** (UNIPAC).
 * 🌍 **Perfil Global & Multilíngue:** Inglês (negócios/técnico), Espanhol (conversação e vivência no Chile), Francês e Italiano em desenvolvimento; viagens e vivência na Europa e América do Sul.
@@ -28,10 +28,11 @@ Hoje, direciono minha trajetória para conectar **Sustentabilidade Corporativa (
 ## 🛠️ Stack Tecnológica & Competências
 
 ```
-Frontend:     HTML5 • CSS3 Semântico • JavaScript (ES6+) • Responsividade • UX/UI
-Backend:      PHP (POO) • MySQL • Modelagem de Bancos Relacionais
-Dados & BI:   Power BI • Excel Avançado • Indicadores Socioambientais (KPIs)
-ESG & Gestão: GRI Standards • ODS / Pacto Global • Governança • Gestão de Crise
+Frontend:       HTML5 • CSS3 Semântico • JavaScript (ES6+) • JSON • Fetch API • UX/UI
+Backend:        PHP (POO) • Framework Laravel • APIs RESTful • MySQL
+DevOps & Cloud: Docker • Linux • AWS (Cloud Fundamentals) • Git & GitHub
+Dados & BI:     Power BI • Excel Avançado • Indicadores Socioambientais (KPIs)
+ESG & Gestão:   GRI Standards • ODS / Pacto Global • Governança • Gestão de Crise
 ```
 
 ---
